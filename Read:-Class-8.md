@@ -1,5 +1,11 @@
 Router (mini application) - 'let router = express.Router();'
 
+Sample syntax:
+
+app.get('/', function (req, res) {
+  res.send('GET request to the homepage')
+});
+
 Options for app.___
 * .use
 * .get
