@@ -4,4 +4,4 @@ Server Side -
 
 Client Side - 
 
-URL encoding - 
+URL encoding - When the username and password are sent via the HTTP protocol, ex. https://Jessica:MySecretPassword@www.soeasytocrack.com/index.html
