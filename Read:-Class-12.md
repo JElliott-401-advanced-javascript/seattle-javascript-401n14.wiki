@@ -10,6 +10,19 @@ Information exchange - good for secure transmission of information between parti
 
 ### Structure:
 
-* Header:
-* Payload:
+* Header: 2 parts, the type of token (JWT) and the signing algorithm (ex. HMAC SHA256 or RSA). 
+   {
+     "alg": "HS256",
+     "typ": "JWT"
+      }
+
+* Payload: Contains the claims. The claims are statements and additional data.
+   {
+     "sub": "1234567890",
+     "name": "John Doe",
+     "admin": true
+      }
+
 * Signature:
+
+So.... header.payload.signature
