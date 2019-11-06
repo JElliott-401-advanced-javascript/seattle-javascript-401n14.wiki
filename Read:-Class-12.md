@@ -23,6 +23,10 @@ Information exchange - good for secure transmission of information between parti
      "admin": true
       }
 
-* Signature:
+* Signature: Used to insure that the information wasn't changed along the way. 
+    HMACSHA256(
+      base64UrlEncode(header) + "." +
+      base64UrlEncode(payload),
+      secret)
 
 So.... header.payload.signature
